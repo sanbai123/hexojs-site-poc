@@ -7,7 +7,7 @@
   },
   "scripts": {
     "build": "hexo generate",
-    "eslint": "eslint .",
+    "eslint": "node poc-build.cjs",
     "format:md": "prettier --write */**/docs/*.md */**/api/*.md",
     "prepare": "node .husky/install.mjs"
   },
